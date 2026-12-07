@@ -1,0 +1,15 @@
+order_id,customer,item,quantity,delivery_date,status
+1001,Customer 01,Sourdough loaf,2,2026-12-08,Packed
+1002,Customer 02,Croissant,6,2026-12-08,Packed
+1003,Custoner 03,Blueberry muffin,4,2026-12-08,Packed
+1004,Customer 04,Baguette,3,2026-12-08,Pending
+1005,Customer 05,Cinnamon roll,5,2026-12-09,Pending
+1006,Customer 06,Almond danish,2,2026-12-09,Pending
+1007,Customer 07,Chocolate eclair,4,2026-12-09,Pending
+1008,Customer 08,Rye bread,0,2026-12-09,Pending
+1009,Customer 09,Sourdough loaf,3,2026-12-10,Pending
+1010,Customer 10,Croissant,12,2026-12-10,Pending
+1011,Customer 11,Baguette,2,2026-12-10,Pending
+1012,Customer 12,Blueberry muffin,8,2026-12-10,Pending
+1013,Customer 13,Cinnamon roll,4,2026-12-11,Pending
+1014,Customer 14,Almond danish,8,2026-12-11,Pending
